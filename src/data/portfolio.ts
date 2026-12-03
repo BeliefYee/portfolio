@@ -24,7 +24,7 @@ export const projects = [
     features: ['지역별 상품 생산 공장 정보 탐색', '공공데이터 API를 통한 공장 정보 연동', '지도 기반 위치 데이터 시각화'],
     architecture: ['React · Vite', 'Spring Boot · Open API', 'MySQL'],
     next: '실제 데이터 처리 흐름과 조회 조건을 문서화하고, 지도 탐색 과정에서 개선할 사용성을 정리할 예정입니다.',
-    github: '', demo: '', period: '상세 일정 등록 예정', members: '참여 인원 등록 예정',
+    github: 'https://github.com/BeliefYee/FactoryPick', demo: '', period: '상세 일정 등록 예정', members: '참여 인원 등록 예정',
   },
 ];
 
