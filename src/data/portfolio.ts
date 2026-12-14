@@ -14,7 +14,7 @@ export const projects = [
     features: ['학습 현황과 콘텐츠를 한눈에 확인하는 대시보드', '학습 공간 관리와 커뮤니티', '역량 진단 및 학습 정보 제공'],
     architecture: ['Next.js · TypeScript', 'Spring Boot · REST API', 'MySQL'],
     next: '담당한 API의 요청·응답과 실제 실행 화면을 보강하고, 사용자 흐름을 기준으로 개선 사항을 정리할 예정입니다.',
-    github: '', demo: '', period: '상세 일정 등록 예정', members: '참여 인원 등록 예정',
+    github: 'https://github.com/team-lms-2026-1/LMS-project', demo: '', period: '상세 일정 등록 예정', members: '참여 인원 등록 예정',
   },
   {
     slug: 'factorypick', title: 'FactoryPick', category: 'LOCATION-BASED DATA VISUALIZATION', subtitle: '데이터 속 공장을 지도 위에서 발견합니다.',
