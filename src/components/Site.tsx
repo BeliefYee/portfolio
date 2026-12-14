@@ -1,7 +1,7 @@
 'use client';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import { Code2, Sun, Moon, Menu, X, Github, Download, Mail } from 'lucide-react';
+import { Code2, Sun, Moon, Menu, X, Github, Mail } from 'lucide-react';
 import { profile } from '@/data/portfolio';
 
 export function Header() {
@@ -12,8 +12,8 @@ export function Header() {
   return <header className="site-header"><div className="header-inner"><Link href="/" className="brand" aria-label="포트폴리오 홈"><span className="brand-icon"><Code2 size={23} /></span>{profile.name}<span className="brand-dot">.</span></Link><nav className={open ? 'navigation open' : 'navigation'} aria-label="주 메뉴">{[['About', 'about'], ['Skills', 'skills'], ['Projects', 'projects'], ['Experience', 'experience']].map(([label, id]) => <Link key={id} href={`/#${id}`} onClick={() => setOpen(false)}>{label}</Link>)}<Link className="nav-contact" href="/#contact" onClick={() => setOpen(false)}>Contact</Link></nav><div className="header-controls"><button className="icon-button" onClick={toggle} aria-label={light ? '다크 모드로 전환' : '라이트 모드로 전환'}>{light ? <Moon size={19} /> : <Sun size={19} />}</button><button className="icon-button menu-toggle" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="메뉴 열기 또는 닫기">{open ? <X /> : <Menu />}</button></div></div></header>;
 }
 
-export function ProfileLinks({ compact = false }: { compact?: boolean }) {
-  return <div className="profile-links">{profile.github ? <a className="button secondary" href={profile.github} target="_blank" rel="noreferrer"><Github size={17} />GitHub</a> : <span className="button secondary unavailable" title="GitHub 주소 등록 예정"><Github size={17} />GitHub <small>등록 예정</small></span>}{!compact && (profile.resume ? <a className="button text-button" href={profile.resume} download><Download size={17} />이력서</a> : <span className="button text-button unavailable"><Download size={17} />이력서 <small>등록 예정</small></span>)}</div>;
+export function ProfileLinks() {
+  return <div className="profile-links">{profile.github ? <a className="button secondary" href={profile.github} target="_blank" rel="noreferrer"><Github size={17} />GitHub</a> : <span className="button secondary unavailable" title="GitHub 주소 등록 예정"><Github size={17} />GitHub <small>등록 예정</small></span>}</div>;
 }
 
 export function Contact() {
